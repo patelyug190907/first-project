@@ -1,1 +1,1 @@
-# first-project
+# begginers python program
